@@ -56,6 +56,9 @@ export default function Layout({ children }: { children: React.ReactNode }) {
             <LogoMark className="size-5 flex-none" />
             © {new Date().getFullYear()} {site.name}
           </p>
+          <p>
+            CNPJ {site.cnpj}
+          </p>
           <p>{new URL(site.url).host}</p>
         </div>
       </footer>
